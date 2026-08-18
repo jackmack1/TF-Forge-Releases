@@ -1,49 +1,53 @@
-# Transformers Character Forge Downloads
+# Transformers Character Forge for Android
 
-This repository hosts public downloads for Transformers Character Forge.
+This branch hosts the Android download track for Transformers Character Forge.
 
-The main source repository may be private. This public repository exists so users and the Windows auto-updater can download release builds without needing source access.
+## Latest Android Package
 
-## Windows
+Download the latest APK from this branch:
 
-Use the newest release titled `Windows v...`.
+```text
+Transformers-Character-Forge-Android-latest.apk
+```
 
-Most users should download:
+Current versioned APK:
+
+```text
+Transformers-Character-Forge-Android-1.0.6.apk
+```
+
+You can also use the GitHub release titled:
+
+```text
+Android v1.0.6
+```
+
+The Android release tag is:
+
+```text
+android-v1.0.6
+```
+
+## Installing
+
+1. Download `Transformers-Character-Forge-Android-latest.apk`.
+2. Open the APK on the Android device.
+3. Allow installation from the browser or file manager if Android asks.
+4. Launch Transformers Character Forge.
+
+## Windows Builds
+
+Windows installers are not maintained on this branch.
+
+For Windows, use the `main` branch or the newest public release titled `Windows v...`.
+
+Most Windows users should download:
 
 ```text
 Transformers-Character-Forge-Setup-x.x.x.exe
 ```
 
-Optional portable build:
+## Branch Layout
 
-```text
-Transformers-Character-Forge-Portable-x.x.x.exe
-```
-
-Do not download these manually:
-
-```text
-latest.yml
-*.blockmap
-```
-
-Those files are used by the automatic Windows updater.
-
-## Android
-
-Use releases titled `Android v...`.
-
-Download the APK:
-
-```text
-Transformers-Character-Forge-Android-x.x.x.apk
-```
-
-Android releases are marked separately from Windows releases so the Windows updater continues to see the newest Windows build as the latest stable release.
-
-## Release Naming
-
-- `Windows v1.0.9` style releases are for Windows installers and portable builds.
-- `Android v1.0.6` style releases are for APK files.
-- Windows releases use normal `v1.0.9` tags because the desktop updater expects that release stream.
-- Android releases use `android-v1.0.6` tags and are kept separate from the Windows update stream.
+- `main` - Windows downloads and updater-facing release information.
+- `android` - Android APK downloads and Android-facing instructions.
