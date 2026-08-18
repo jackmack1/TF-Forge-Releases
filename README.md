@@ -13,19 +13,19 @@ Transformers-Character-Forge-Android-latest.apk
 Current versioned APK:
 
 ```text
-Transformers-Character-Forge-Android-1.0.6.apk
+Transformers-Character-Forge-Android-1.0.9.apk
 ```
 
 You can also use the GitHub release titled:
 
 ```text
-Android v1.0.6
+Android v1.0.9
 ```
 
 The Android release tag is:
 
 ```text
-android-v1.0.6
+android-v1.0.9
 ```
 
 ## Installing
